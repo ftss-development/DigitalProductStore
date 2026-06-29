@@ -8,7 +8,7 @@ import { Product, CartItem, Order } from './store.models';
 })
 export class StoreService {
   private readonly http = inject(HttpClient);
-  private readonly apiUrl = 'http://localhost:3000/api';
+  private readonly apiUrl = 'https://digitalproductstoreapi.onrender.com/api';
   // Theme state
   readonly theme = signal<'dark' | 'light'>('dark');
 
