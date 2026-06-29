@@ -1,0 +1,66 @@
+[
+  {
+    "id": "prod-1",
+    "title": "Quantum UI Kit",
+    "description": "A futuristic Figma-to-Angular design system with 200+ responsive dark-mode components, customized charts, and glassmorphism elements.",
+    "price": 49,
+    "category": "design",
+    "imageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=600&auto=format&fit=crop&q=60",
+    "downloadUrl": "/downloads/quantum-ui-kit.zip",
+    "features": [
+      "200+ Component Variants",
+      "Figma File Included",
+      "Tailwind CSS v4 & CSS variables support",
+      "Lifetime Free Updates"
+    ],
+    "requiresKey": false
+  },
+  {
+    "id": "prod-2",
+    "title": "SaaS Boilerplate Pro",
+    "description": "Production-ready Angular app starter with OAuth integration, Stripe payment flows simulator, dynamic roles, and fully customizable dashboard.",
+    "price": 99,
+    "category": "software",
+    "imageUrl": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&auto=format&fit=crop&q=60",
+    "downloadUrl": "/downloads/saas-boilerplate-pro.zip",
+    "features": [
+      "Angular Signals State",
+      "JWT Auth simulator",
+      "Mock Database migrations",
+      "Docker & CI/CD configurations"
+    ],
+    "requiresKey": true
+  },
+  {
+    "id": "prod-3",
+    "title": "The Art of Clean Code",
+    "description": "A masterclass e-book detailing practical architectural patterns, structural design principles, refactoring techniques, and testing methodologies.",
+    "price": 19,
+    "category": "ebook",
+    "imageUrl": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=600&auto=format&fit=crop&q=60",
+    "downloadUrl": "/downloads/art-of-clean-code.pdf",
+    "features": [
+      "280 PDF pages",
+      "Epub & Kindle formats",
+      "15+ Code Refactoring exercises",
+      "Community Discord access"
+    ],
+    "requiresKey": false
+  },
+  {
+    "id": "prod-4",
+    "title": "Synthwave Lo-fi Beats Bundle",
+    "description": "Royalty-free premium audio pack featuring 10 synthwave lo-fi tracks, individual stems, MIDI files, and synthesizer presets.",
+    "price": 29,
+    "category": "audio",
+    "imageUrl": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=600&auto=format&fit=crop&q=60",
+    "downloadUrl": "/downloads/synthwave-beats-pack.zip",
+    "features": [
+      "10 High-quality WAV tracks",
+      "100% Royalty-Free license",
+      "Stems & MIDI loops included",
+      "Bonus Serum synth presets"
+    ],
+    "requiresKey": false
+  }
+]

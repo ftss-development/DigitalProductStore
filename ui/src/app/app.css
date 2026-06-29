@@ -1,0 +1,44 @@
+.site-footer {
+    background-color: #222;
+    /* Dark Background (डार्क बैकग्राउंड) */
+    color: #fff;
+    /* White Text (सफ़ेद टेक्स्ट) */
+    padding: 20px 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer-content p {
+    margin: 0 0 10px 0;
+    font-size: 14px;
+}
+
+.footer-links {
+    list-style: none;
+    /* Remove Dots (बुलेट पॉइंट्स हटाएँ) */
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    /* Space between links (लिंक्स के बीच की दूरी) */
+}
+
+.footer-links a {
+    color: #bbb;
+    text-decoration: none;
+    /* Remove Underline (अंडरलाइन हटाएँ) */
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+/* Hover Effect (होवर इफेक्ट) */
+.footer-links a:hover {
+    color: #fff;
+}
